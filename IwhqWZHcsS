@@ -1,0 +1,22 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for i in range(10)]
+
+# Sort the list in descending order
+random_list.sort(reverse=True)
+
+# Print the sorted list
+print(random_list)
+
+# Create a dictionary with random keys and values
+random_dict = {random.choice(['a', 'b', 'c']): random.randint(1, 100) for i in range(5)}
+
+# Print the dictionary
+print(random_dict)
+
+# Generate a random string of characters
+random_string = ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for i in range(10))
+
+# Print the random string
+print(random_string)
